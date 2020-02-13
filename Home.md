@@ -20,11 +20,3 @@ The work done in phase 1 helped us learn and understand the following processes.
 * Collection of large amounts of data
 * Screening of large amounts of data to extract feature specific information per business requirements
 * Identification of frequency of the occurrence of data enabling the understanding of the content's popularity 
-
-## Code Snippets:
-
-
-## Output:
-
-
-## References:
